@@ -1,4 +1,3 @@
-<h1> archivist package - Tags </h1>
 Archivist package is a set of tools for datasets and plots archivisation in [R](http://cran.r-project.org/). 
 Every object can be archived with his unique `Tags`, that depends on object's class. `Tags` are attributes of an object, i.e., a `class`, a `name`, names of object's parts, etc..  So far supported objects list is presented below. Objects are divided thematically. The list of object `Tags` vary across object's classes.
 
