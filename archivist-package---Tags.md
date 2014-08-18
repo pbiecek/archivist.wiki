@@ -55,7 +55,7 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - data
 
 <h3> partition  </h3>
-<h5> which is a result of `pam`, `clara` or `fanny` functions </h5>
+<h5> which is a result of pam, clara or fanny functions </h5>
 - date
 - name
 - class
