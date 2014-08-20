@@ -15,6 +15,8 @@ Makes it easy to restore such artifacts.
 Archivist allows to check if new artifact is the exact 
   copy that was produced some time ago.
   That might be useful either for testing or caching.
+
+
 `archivist` is a set of tools for datasets and plots archivisation.
 
 
