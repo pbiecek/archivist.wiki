@@ -1,5 +1,6 @@
 Welcome to the `archivist` wiki!
 
+`archivist` is a set of tools for datasets and plots archivisation.
 
 For more information see:
 - [Tags](https://github.com/pbiecek/archivist/wiki/archivist-package---Tags),
