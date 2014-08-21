@@ -12,7 +12,11 @@ Functions using Repository are:
 - `searchInLocalRepo`,
 - `searchInGithubRepo`,
 - `summaryLocalRepo`,
-- `summaryGithubRepo`.
+- `summaryGithubRepo`,
+- `copyToRepo`.
 
 Function creating Repository is: 
 - `createEmptyRepo`.
+
+Function deleting Repository is: 
+- `deleteRepo`.
