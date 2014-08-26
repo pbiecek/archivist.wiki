@@ -10,7 +10,6 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - class
 - call
 - name
-- data
 - date
 
 <h3> glmnet  </h3>
@@ -18,8 +17,7 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - name
 - class
 - call
-- beta
-- lambda
+
 
 <h3> survfit </h3>
 - date
@@ -34,7 +32,6 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - name
 - class
 - date
-- data
 - labelx
 - labely
 
@@ -52,7 +49,7 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - class
 - ac
 - merge
-- data
+
 
 <h3> partition  </h3>
 <h5> which is a result of pam, clara or fanny functions </h5>
@@ -60,7 +57,6 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - name
 - class
 - call
-- data
 - objective
 
 <h3> lda </h3>
