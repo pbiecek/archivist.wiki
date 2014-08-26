@@ -48,7 +48,6 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 - name
 - class
 - ac
-- merge
 
 
 <h3> partition  </h3>
