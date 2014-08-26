@@ -10,6 +10,8 @@ Functions using `Tags` are:
 - `searchInLocalRepo`,
 - `searchInGithubRepo`.
 
+Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist-package-md5hash).
+
 <h1> Regression Models </h1> 
 <h3> lm </h3>
 - coefname
