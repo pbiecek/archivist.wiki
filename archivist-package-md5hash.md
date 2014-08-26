@@ -7,7 +7,9 @@ For every object, `md5hash` is a unique string of length 32 that comes out as a 
 Functions that take `md5hash` as a parameter are:
 - `rmFromRepo`,
 - `loadFromLocalRepo`,
-- `loadFromGithubRepo`.
+- `loadFromGithubRepo`,
+- `copyLocalRepo`,
+- `copyGithubRepo`.
 
 Functions returning `md5hash` as a value are:
 - `searchInLocalRepo`,
@@ -15,5 +17,5 @@ Functions returning `md5hash` as a value are:
 - `saveToRepo`.
 
 Functions returning `md5hahes` as a data.frame are:
-- `summaryLocalRepo`,
-- `summaryGithubRepo`.
+- `showLocalRepo`,
+- `showGithubRepo`.
