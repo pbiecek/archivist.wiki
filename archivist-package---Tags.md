@@ -7,10 +7,8 @@ Every object can be archived with his unique `Tags`, that depends on object's cl
 One can specify his own Tags for artifacts by setting artifact's attribute before call of the saveToRepo function like this: `attr(x, "tags" ) = c( "name1", "name2" )`, where `x` is artifact and `name1, name2` are Tags specified by an user.
 
 Functions using `Tags` are:
-- copyLocalRepo,
-- copyGithubRepo,
-- searchInLocalRepo,
-- searchInGithubRepo.
+- `searchInLocalRepo`,
+- `searchInGithubRepo`.
 
 <h1> Regression Models </h1> 
 <h3> lm </h3>
