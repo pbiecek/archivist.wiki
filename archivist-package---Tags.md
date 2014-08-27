@@ -16,7 +16,6 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 <h3> lm </h3>
 - coefname
 - class
-- call
 - name
 - date
 
@@ -24,14 +23,12 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
-- call
 
 
 <h3> survfit </h3>
 - date
 - name
 - class
-- call
 - strata
 - type
 
@@ -47,7 +44,6 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
-- call
 
 <h1> Results of Agglomeration Methods </h1>
 <h3> twins  </h3>
@@ -63,20 +59,17 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
-- call
 - objective
 
 <h3> lda </h3>
 - date
 - name
 - class
-- call
 
 <h3> qda </h3>
 - date
 - name
 - class
-- call
 - terms
 
 <h1> Statistical tests </h1>
