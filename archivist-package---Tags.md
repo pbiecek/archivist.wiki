@@ -18,6 +18,17 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - class
 - name
 - date
+````{Ruby}
+                          artifact                                           tag
+1 cd6557c6163a6f9800f308f343e75e72                                    name:model
+2 cd6557c6163a6f9800f308f343e75e72                                      class:lm
+3 cd6557c6163a6f9800f308f343e75e72                          coefname:(Intercept)
+4 cd6557c6163a6f9800f308f343e75e72                          coefname:Sepal.Width
+5 cd6557c6163a6f9800f308f343e75e72                         coefname:Petal.Length
+6 cd6557c6163a6f9800f308f343e75e72                          coefname:Petal.Width
+7 cd6557c6163a6f9800f308f343e75e72                      date:2014-08-28 14:24:31
+8 7a761a2ae54f3d90060a9f6ca04b3506 relationWith:cd6557c6163a6f9800f308f343e75e72
+````
 
 <h3> glmnet  </h3>
 - date
