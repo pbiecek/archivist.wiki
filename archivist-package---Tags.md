@@ -39,6 +39,15 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - labelx
 - labely
+````{Ruby}
+                          artifact                                           tag
+1 f37e0377acd63db9945376a45d7c8ead                                     labelx:gp
+2 f37e0377acd63db9945376a45d7c8ead                                      labely:y
+3 f37e0377acd63db9945376a45d7c8ead                                  class:ggplot
+4 f37e0377acd63db9945376a45d7c8ead                                name:myplot123
+5 f37e0377acd63db9945376a45d7c8ead                      date:2014-08-28 14:23:36
+6 7ba6aa7f818187befb3efdc8728a00ac relationWith:f37e0377acd63db9945376a45d7c8ead
+````
 
 <h3> trellis </h3>
 - date
