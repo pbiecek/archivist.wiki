@@ -101,7 +101,13 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
-
+````{Ruby}
+                          artifact                                           tag
+1 2ae5f73c0b979532555fb3800458a4d4                                     name:lda1
+2 2ae5f73c0b979532555fb3800458a4d4                                     class:lda
+3 2ae5f73c0b979532555fb3800458a4d4                      date:2014-08-28 14:27:54
+4 53a9f3aa4235e111524dda17aad2ee3a relationWith:2ae5f73c0b979532555fb3800458a4d4
+````
 <h3> qda </h3>
 - date
 - name
