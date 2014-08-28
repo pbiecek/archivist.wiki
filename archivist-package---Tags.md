@@ -72,7 +72,14 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - name
 - class
 - ac
-
+````{Ruby}
+                          artifact                                           tag
+1 db864b3dcc09888f5f7f2750b4ab553d                                     name:agn1
+2 db864b3dcc09888f5f7f2750b4ab553d                                   class:agnes
+3 db864b3dcc09888f5f7f2750b4ab553d                      date:2014-08-28 14:26:18
+4 db864b3dcc09888f5f7f2750b4ab553d                          ac:0.797755535467609
+5 c2380a7b8c090d6564ff12cdd60aaf7f relationWith:db864b3dcc09888f5f7f2750b4ab553d
+````
 
 <h3> partition  </h3>
 <h5> which is a result of pam, clara or fanny functions </h5>
