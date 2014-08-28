@@ -87,6 +87,15 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - name
 - class
 - objective
+````{Ruby}
+                          artifact                                           tag
+1 6f7ee052d93c92d59bf2e37600954f66                                   name:fannyx
+2 6f7ee052d93c92d59bf2e37600954f66                                   class:fanny
+3 6f7ee052d93c92d59bf2e37600954f66                      date:2014-08-28 14:27:14
+4 6f7ee052d93c92d59bf2e37600954f66                    objective:13.0959721023012
+5 6f7ee052d93c92d59bf2e37600954f66                               objective:1e-15
+6 0d14008047b3f36d1d9c578bd3d8404a relationWith:6f7ee052d93c92d59bf2e37600954f66
+````
 
 <h3> lda </h3>
 - date
