@@ -113,6 +113,14 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - name
 - class
 - terms
+````{Ruby}
+                          artifact                                           tag
+1 fdf1922d88bb7369896886dfa7da16f6                                     name:qda1
+2 fdf1922d88bb7369896886dfa7da16f6                                     class:qda
+3 fdf1922d88bb7369896886dfa7da16f6                      date:2014-08-28 14:28:55
+4 fdf1922d88bb7369896886dfa7da16f6                                        terms:
+5 4d504b6c315c9be389f2e84186fa64c5 relationWith:fdf1922d88bb7369896886dfa7da16f6
+````
 
 <h1> Statistical tests </h1>
 <h3> htest </h3>
