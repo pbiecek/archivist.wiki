@@ -91,5 +91,16 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - class
 - date
 - varname
+````{Ruby}
+                          artifact                      tag
+1 ff575c261c949d073b2895b05d1097c3                name:iris
+2 ff575c261c949d073b2895b05d1097c3     varname:Sepal.Length
+3 ff575c261c949d073b2895b05d1097c3      varname:Sepal.Width
+4 ff575c261c949d073b2895b05d1097c3     varname:Petal.Length
+5 ff575c261c949d073b2895b05d1097c3      varname:Petal.Width
+6 ff575c261c949d073b2895b05d1097c3          varname:Species
+7 ff575c261c949d073b2895b05d1097c3         class:data.frame
+8 ff575c261c949d073b2895b05d1097c3 date:2014-08-28 14:22:42
+````
 
 
