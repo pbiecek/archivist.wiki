@@ -52,7 +52,7 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 ````{Ruby}
                           artifact                      tag
 1 a2b1632131f5d99dd1092344a1898088               name:myFit
-2 a2b1632131f5d99dd1092344a1898088        class:survfit.cox
+2 a2b1632131f5d99dd1092344a1898088            class:survfit
 3 a2b1632131f5d99dd1092344a1898088 date:2014-08-29 11:12:19
 4 a2b1632131f5d99dd1092344a1898088                 strata:3
 5 a2b1632131f5d99dd1092344a1898088                 strata:2
