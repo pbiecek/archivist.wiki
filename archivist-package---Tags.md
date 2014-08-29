@@ -71,6 +71,13 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
+````{Ruby}
+                          artifact                                           tag
+1 506effb5781140c71a388022d3c8b004                             name:trellis.plot
+2 506effb5781140c71a388022d3c8b004                                 class:trellis
+3 506effb5781140c71a388022d3c8b004                      date:2014-08-29 11:01:25
+4 f49104cd336e6417f89141855c0fe4a7 relationWith:506effb5781140c71a388022d3c8b004
+````
 
 <h1> Results of Agglomeration Methods </h1>
 <h3> twins  </h3>
