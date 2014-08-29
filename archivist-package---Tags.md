@@ -166,6 +166,12 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - name
 - class
 - date
+````{Ruby}
+                          artifact                      tag
+1 e74a7838ca62b5998d6753a8458ef7b7           name:survModel
+2 e74a7838ca62b5998d6753a8458ef7b7              class:coxph
+3 e74a7838ca62b5998d6753a8458ef7b7 date:2014-08-29 11:13:11
+````
 
 <h3> data.frame </h3>
 - name
@@ -183,4 +189,3 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 7 ff575c261c949d073b2895b05d1097c3         class:data.frame
 8 ff575c261c949d073b2895b05d1097c3 date:2014-08-28 14:22:42
 ````
-
