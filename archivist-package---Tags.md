@@ -34,6 +34,13 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
+````{Ruby}
+                          artifact                                           tag
+1 d0c8af6c1404d3aa62b3dc3b87f50705                                  name:glmnet1
+2 d0c8af6c1404d3aa62b3dc3b87f50705                                   class:elnet
+3 d0c8af6c1404d3aa62b3dc3b87f50705                      date:2014-08-29 10:51:03
+4 879d47c6db01bed031b881cc27876ac1 relationWith:d0c8af6c1404d3aa62b3dc3b87f50705
+````
 
 
 <h3> survfit </h3>
