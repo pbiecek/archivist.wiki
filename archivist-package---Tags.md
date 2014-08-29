@@ -143,6 +143,14 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - date
 - name
 - class
+````{Ruby}
+                          artifact                              tag
+1 df598bf17a3f149e004eede9c68313fa                   name:this.test
+2 df598bf17a3f149e004eede9c68313fa                      class:htest
+3 df598bf17a3f149e004eede9c68313fa              alternative:greater
+4 df598bf17a3f149e004eede9c68313fa method:Wilcoxon signed rank test
+5 df598bf17a3f149e004eede9c68313fa         date:2014-08-29 11:03:45
+````
 
 <h1> When non of above is specified, tags are corresponded by default </h1>
 <h3> default  </h3>
