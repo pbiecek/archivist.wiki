@@ -50,13 +50,14 @@ Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist
 - strata
 - type
 ````{Ruby}
-                          artifact                      tag
-1 a2b1632131f5d99dd1092344a1898088               name:myFit
-2 a2b1632131f5d99dd1092344a1898088            class:survfit
-3 a2b1632131f5d99dd1092344a1898088 date:2014-08-29 11:12:19
-4 a2b1632131f5d99dd1092344a1898088                 strata:3
-5 a2b1632131f5d99dd1092344a1898088                 strata:2
-6 a2b1632131f5d99dd1092344a1898088               type:right
+                          artifact                                           tag
+1 1d85e04b24e5129f0b7577b270d24ab4                                    name:myFit
+2 1d85e04b24e5129f0b7577b270d24ab4                                 class:survfit
+3 1d85e04b24e5129f0b7577b270d24ab4                      date:2014-08-29 11:23:30
+4 1d85e04b24e5129f0b7577b270d24ab4                                      strata:3
+5 1d85e04b24e5129f0b7577b270d24ab4                                      strata:2
+6 1d85e04b24e5129f0b7577b270d24ab4                                    type:right
+7 917b56fd9edd81e088f8f7ada48cda95 relationWith:1d85e04b24e5129f0b7577b270d24ab4
 ````
 
 <h1> Plots </h1>
