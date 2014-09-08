@@ -8,13 +8,13 @@ Archivist helps to store and manage artifacts created in R.
  
 Archivist allows you to store selected artifacts as a binary files
    together with their metadata and relations.
-Archivist allows to share artifacts with others, either through shared folder or github.
-Archivist allows to look for already created artifacts by using it's class, 
-  name, date of the creation or other properties.
-Makes it easy to restore such artifacts.
-Archivist allows to check if new artifact is the exact 
-  copy that was produced some time ago.
-  That might be useful either for testing or caching.
+Archivist allows you to share artifacts with others, either through a shared folder or github.
+Archivist allows you to look for already created artifacts by using its class, 
+  name, date of creation or other properties.
+It also facilitates restoring such artifacts.
+Archivist allows to check if a new artifact is the exact 
+  copy of the one that was produced some time ago.
+  This might be useful either for testing or caching.
 
 
 `archivist` is a set of tools for datasets and plots archiving.
