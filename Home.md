@@ -17,7 +17,7 @@ Archivist allows to check if new artifact is the exact
   That might be useful either for testing or caching.
 
 
-`archivist` is a set of tools for datasets and plots archivisation.
+`archivist` is a set of tools for datasets and plots archiving.
 
 
 
