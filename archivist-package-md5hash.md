@@ -9,11 +9,16 @@ Functions that take `md5hash` as a parameter are:
 - `loadFromLocalRepo`,
 - `loadFromGithubRepo`,
 - `copyLocalRepo`,
-- `copyGithubRepo`.
+- `copyGithubRepo`,
+- `getTagsGithub`,
+- `getTagsLocal`.
 
 Functions returning `md5hash` as a value are:
 - `searchInLocalRepo`,
 - `searchInGithubRepo`,
+- `multiSearchInLocalRepo`,
+- `multiSearchInGithubRepo`,
+- `shinySearchInLocalRepo`,
 - `saveToRepo`.
 
 Functions returning `md5hahes` as a data.frame are:
