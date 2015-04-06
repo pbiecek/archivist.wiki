@@ -13,6 +13,8 @@ Functions using `Repository` are:
 - `searchInGithubRepo`,
 - `summaryLocalRepo`,
 - `summaryGithubRepo`,
+- `setLocalRepo`,
+- `setGlobalRepo`,
 - `copyToRepo`.
 
 Function creating `Repository` is: 
