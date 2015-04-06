@@ -69,3 +69,6 @@ Functions:
 
 `zipGithubRepo`
 `zipLocalRepo`
+
+`setLocalRepo`
+`setGithubRepo`
