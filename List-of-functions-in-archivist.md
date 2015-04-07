@@ -67,8 +67,8 @@ Functions:
 `summaryLocalRepo`
 
 
-`tarGithubRepo`
-`tarLocalRepo`
+`zipGithubRepo`
+`zipLocalRepo`
 
 `setLocalRepo`
 `setGithubRepo`
