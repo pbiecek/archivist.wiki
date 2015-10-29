@@ -35,7 +35,7 @@ Functions coping `Repository` are:
 
 Functions creating a zip archive from an existing `Repository` are:
 - `zipLocalRepo`,
-- `zipGithubRepo}`.
+- `zipGithubRepo`.
 
 Functions setting global path to the `Repository` are:
 - `setLocalRepo`,
