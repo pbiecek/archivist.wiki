@@ -18,7 +18,7 @@ Functions using `Repository` are:
 - `searchInGithubRepo`,
 - `shinySearchInLocalRepo`,
 - `summaryLocalRepo`,
-- `summaryGithubRepo`,
+- `summaryGithubRepo`.
 
 Function creating `Repository` is: 
 - `createEmptyRepo`.
