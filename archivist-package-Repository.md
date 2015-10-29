@@ -10,8 +10,11 @@ Functions using `Repository` are:
 - `aread`,
 - `asearch`,
 - `cache`,
+- `getTags`,
 - `loadFromLocalRepo`,
 - `loadFromGithubRepo`,
+- `multiSearchInLocalRepo`,
+- `multiSearchInGithubRepo`,
 - `rmFromRepo`,
 - `saveToRepo`,
 - `searchInLocalRepo`,
@@ -29,6 +32,10 @@ Function deleting `Repository` is:
 Functions coping `Repository` are:
 - `copyLocalRepo`,
 - `copyGithubRepo`.
+
+Functions creating a zip archive from an existing `Repository` are:
+- `zipLocalRepo`,
+- `zipGithubRepo}`.
 
 Functions setting global path to the `Repository` are:
 - `setLocalRepo`,
