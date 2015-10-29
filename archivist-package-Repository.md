@@ -5,24 +5,31 @@
 `Repository` is folder with an SQLite database stored in a file named backpack.db and a subdirectory named gallery with collection of object saved as .rda files. 
 
 Functions using `Repository` are:
-- `saveToRepo`,
-- `rmFromRepo`,
+- `addTagsRepo`,
+- `ahistory',
+- `aread`,
+- `asearch`,
+- `cache`,
 - `loadFromLocalRepo`,
 - `loadFromGithubRepo`,
+- `rmFromRepo`,
+- `saveToRepo`,
 - `searchInLocalRepo`,
 - `searchInGithubRepo`,
+- `shinySearchInLocalRepo
 - `summaryLocalRepo`,
 - `summaryGithubRepo`,
-- `setLocalRepo`,
-- `setGlobalRepo`,
-- `copyToRepo`.
 
 Function creating `Repository` is: 
 - `createEmptyRepo`.
+
+Function deleting `Repository` is: 
+- `deleteRepo`.
 
 Functions coping `Repository` are:
 - `copyLocalRepo`,
 - `copyGithubRepo`.
 
-Function deleting `Repository` is: 
-- `deleteRepo`.
+Functions setting global path to the `Repository` are:
+- `setLocalRepo`,
+- `setGithubRepo`.
