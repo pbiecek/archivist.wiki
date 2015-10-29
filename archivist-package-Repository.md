@@ -6,7 +6,7 @@
 
 Functions using `Repository` are:
 - `addTagsRepo`,
-- `ahistory',
+- `ahistory`,
 - `aread`,
 - `asearch`,
 - `cache`,
@@ -16,7 +16,7 @@ Functions using `Repository` are:
 - `saveToRepo`,
 - `searchInLocalRepo`,
 - `searchInGithubRepo`,
-- `shinySearchInLocalRepo
+- `shinySearchInLocalRepo`,
 - `summaryLocalRepo`,
 - `summaryGithubRepo`,
 
