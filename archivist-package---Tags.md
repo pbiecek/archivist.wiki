@@ -2,7 +2,7 @@ Archivist package is a set of tools for datasets and plots archivisation in [R](
 
 Each artifact can be archived with his unique `Tags` which are attributes of an artifact. They can be the artifact's `name`, `class` or `archiving date`. Furthermore, for various artifact's classes more different `Tags` are available. 
 
-A `Tag` is represented as a string and usually has the following structure `"Tagkey:Tagvalue"`, e.g., `"name:iris"`.
+A `Tag` is represented as a string and usually has the following structure `"TagKey:TagValue"`, e.g., `"name:iris"`.
 
 `Tags` are stored in the Repository. If data is extracted from an artifact then a special `Tag` named `relationWith` is created. It specifies with which artifact this data is related to.
 
