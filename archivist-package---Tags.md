@@ -1,17 +1,12 @@
 Archivist package is a set of tools for datasets and plots archivisation in [R](http://cran.r-project.org/). 
-Each artifact can be archived with his unique `Tags` which are attributes of an artifact, i.e., a `class`, a `name`, names of artifact's parts, etc...
 
-`Tags` are stored in the Repository. If data is extracted from object a special `Tag` named `relationWith` is created, and specifies with which object this data is related to.
+Each artifact can be archived with his unique `Tags` which are attributes of an artifact. They can be the artifact's `name`, `class` or `archiving date`. Furthermore, for various artifact's classes more different `Tags` are available. 
 
-<h5> Note </h5>
-One can specify his own Tags for artifacts by setting artifact's attribute before call of the saveToRepo function like this: `attr(x, "tags" ) = c( "name1", "name2" )`, where `x` is artifact and `name1, name2` are Tags specified by an user.
+A `Tag` is represented as a string and usually has the following structure "Tagkey:Tagvalue", e.g., `"name:iris"`.
 
-Functions using `Tags` are:
-- `searchInLocalRepo`,
-- `searchInGithubRepo`.
+`Tags` are stored in the Repository. If data is extracted from an artifact then a special `Tag` named `relationWith` is created. It specifies with which artifact this data is related to.
 
-Their result are [md5hashes](https://github.com/pbiecek/archivist/wiki/archivist-package-md5hash).
-
+The list of supported artifacts which are divided thematically is presented below:
 <h1> Regression Models </h1> 
 <h3> lm </h3>
 - coefname
@@ -241,3 +236,14 @@ This is possible when using chaining code like this below:
 [21] "class:data.frame"                                                                                                                                                                                                                                                                      
 [22] "date:2014-09-08 20:42:20"   
 ````
+Functions using `Tags` are:
+- `addTagsRepo`
+- `getTagsLocal`,
+- `getTagsGithub`,
+- `searchInLocalRepo`,
+- `searchInGithubRepo`.
+
+<h5> Note </h5>
+In the following way one can specify his own `Tags` for artifacts by setting artifact's attribute before call of the `saveToRepo` function:
+`attr(x, "tags" ) = c( "name1", "name2" )`, where `x` is artifact and `name1, name2` are Tags specified by a user. It can be also done in a new, simpler way by using \code{userTags} parameter like this: 
+`saveToRepo(model, repoDir, userTags = c("my_model", "do not delete"))`
