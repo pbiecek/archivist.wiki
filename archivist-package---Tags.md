@@ -2,7 +2,7 @@ Archivist package is a set of tools for datasets and plots archivisation in [R](
 
 Each artifact can be archived with his unique `Tags` which are attributes of an artifact. They can be the artifact's `name`, `class` or `archiving date`. Furthermore, for various artifact's classes more different `Tags` are available. 
 
-A `Tag` is represented as a string and usually has the following structure "Tagkey:Tagvalue", e.g., `"name:iris"`.
+A `Tag` is represented as a string and usually has the following structure `"Tagkey:Tagvalue"`, e.g., `"name:iris"`.
 
 `Tags` are stored in the Repository. If data is extracted from an artifact then a special `Tag` named `relationWith` is created. It specifies with which artifact this data is related to.
 
@@ -237,7 +237,7 @@ This is possible when using chaining code like this below:
 [22] "date:2014-09-08 20:42:20"   
 ````
 Functions using `Tags` are:
-- `addTagsRepo`
+- `addTagsRepo`,
 - `getTagsLocal`,
 - `getTagsGithub`,
 - `searchInLocalRepo`,
@@ -246,4 +246,4 @@ Functions using `Tags` are:
 <h5> Note </h5>
 In the following way one can specify his own `Tags` for artifacts by setting artifact's attribute before call of the `saveToRepo` function:
 `attr(x, "tags" ) = c( "name1", "name2" )`, where `x` is artifact and `name1, name2` are Tags specified by a user. It can be also done in a new, simpler way by using \code{userTags} parameter like this: 
-`saveToRepo(model, repoDir, userTags = c("my_model", "do not delete"))`
+`saveToRepo(model, repoDir, userTags = c("my_model", "do not delete"))`.
