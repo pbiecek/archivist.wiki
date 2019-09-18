@@ -7,14 +7,17 @@ A `Tag` is represented as a string and usually has the following structure `"Tag
 `Tags` are stored in the Repository. If data is extracted from an artifact then a special `Tag` named `relationWith` is created. It specifies with which artifact this data is related to.
 
 The list of supported artifacts which are divided thematically is presented below:
+
 <h1> Regression Models </h1> 
 <h3> lm </h3>
+
 - name
 - class
 - coefname
 - rank
 - df.residual
 - date
+
 ````{Ruby}
                            artifact                                           tag
 1  cd6557c6163a6f9800f308f343e75e72                                    name:model
@@ -28,7 +31,9 @@ The list of supported artifacts which are divided thematically is presented belo
 9  cd6557c6163a6f9800f308f343e75e72                      date:2015-12-16 09:25:51
 10 7a761a2ae54f3d90060a9f6ca04b3506 relationWith:cd6557c6163a6f9800f308f343e75e72
 ````
+
 <h3> summary.lm </h3>
+
 - name
 - class
 - sigma
@@ -38,6 +43,7 @@ The list of supported artifacts which are divided thematically is presented belo
 - fstatistic
 - fstatistic.df
 - date
+
 ````{Ruby}
                            artifact                      tag
 1  159d608f0a3e80d623c8e6f90c5d0c0c       name:summary.model
@@ -53,7 +59,9 @@ The list of supported artifacts which are divided thematically is presented belo
 11 159d608f0a3e80d623c8e6f90c5d0c0c        fstatistic.df:146
 12 159d608f0a3e80d623c8e6f90c5d0c0c date:2015-12-16 09:49:30
 ````
+
 <h3> glmnet  </h3>
+
 - name
 - class
 - dim
@@ -62,6 +70,7 @@ The list of supported artifacts which are divided thematically is presented belo
 - offset
 - nobs
 - date
+
 ````{Ruby}
                            artifact                                           tag
 1  515b361852c5f72eaa1eaf9da068ffa1                                  name:glmnet1
@@ -79,6 +88,7 @@ The list of supported artifacts which are divided thematically is presented belo
 
 
 <h3> survfit </h3>
+
 - name
 - class
 - n
@@ -87,6 +97,7 @@ The list of supported artifacts which are divided thematically is presented belo
 - conf.int
 - strata
 - date
+
 ````{Ruby}
                           artifact                                           tag
 1 7756e19f11f2e8b8ff22ecaf2e65d58a                                 name:survfit1
@@ -107,6 +118,7 @@ The list of supported artifacts which are divided thematically is presented belo
 - date
 - labelx
 - labely
+
 ````{Ruby}
                           artifact                                           tag
 1 4f84d3942c6cf910fc70d0031cb4e07d                                     labelx:gp
@@ -119,9 +131,11 @@ The list of supported artifacts which are divided thematically is presented belo
 ````
 
 <h3> trellis </h3>
+
 - date
 - name
 - class
+
 ````{Ruby}
                           artifact                                           tag
 1 506effb5781140c71a388022d3c8b004                             name:trellis.plot
@@ -133,10 +147,12 @@ The list of supported artifacts which are divided thematically is presented belo
 <h1> Results of Agglomeration Methods </h1>
 <h3> twins  </h3>
 <h5> which is a result of agnes, diana or mona functions </h5>
+
 - date
 - name
 - class
 - ac
+
 ````{Ruby}
                           artifact                                           tag
 1 db864b3dcc09888f5f7f2750b4ab553d                                     name:agn1
@@ -149,6 +165,7 @@ The list of supported artifacts which are divided thematically is presented belo
 
 <h3> partition  </h3>
 <h5> which is a result of pam, clara or fanny functions </h5>
+
 - name
 - class
 - memb.exp
@@ -186,6 +203,7 @@ The list of supported artifacts which are divided thematically is presented belo
 ````
 
 <h3> lda </h3>
+
 - name
 - class
 - N
@@ -194,6 +212,7 @@ The list of supported artifacts which are divided thematically is presented belo
 - prior
 - svd
 - date
+
 ````{Ruby}
                            artifact                                           tag
 1  2ae5f73c0b979532555fb3800458a4d4                                     name:lda1
@@ -213,7 +232,9 @@ The list of supported artifacts which are divided thematically is presented belo
 15 2ae5f73c0b979532555fb3800458a4d4                      date:2015-12-16 10:24:22
 16 53a9f3aa4235e111524dda17aad2ee3a relationWith:2ae5f73c0b979532555fb3800458a4d4
 ````
+
 <h3> qda </h3>
+
 - name
 - class
 - N
@@ -248,6 +269,7 @@ The list of supported artifacts which are divided thematically is presented belo
 
 <h1> Statistical tests </h1>
 <h3> htest </h3>
+
 - name
 - class
 - method
@@ -259,7 +281,6 @@ The list of supported artifacts which are divided thematically is presented belo
 - conf.int.
 - estimate
 - date
-
 
 ````{Ruby}
                            artifact                                           tag
@@ -280,9 +301,11 @@ The list of supported artifacts which are divided thematically is presented belo
 
 <h1> When non of above is specified, tags are corresponded by default </h1>
 <h3> default  </h3>
+
 - name
 - class
 - date
+
 ````{Ruby}
                           artifact                      tag
 1 e74a7838ca62b5998d6753a8458ef7b7           name:survModel
@@ -295,6 +318,7 @@ The list of supported artifacts which are divided thematically is presented belo
 - class
 - date
 - varname
+
 ````{Ruby}
                           artifact                      tag
 1 ff575c261c949d073b2895b05d1097c3                name:iris
@@ -309,6 +333,7 @@ The list of supported artifacts which are divided thematically is presented belo
 
 <h2> Storing origin code as a `name Tag` </h2>
 This is possible when using chaining code like this below:
+
 ````{Ruby}
 > # origin of the artifacts stored as a name - chaining code
 > library(dplyr)
@@ -353,7 +378,9 @@ This is possible when using chaining code like this below:
 [21] "class:data.frame"                                                                                                                                                                                                                                                                      
 [22] "date:2014-09-08 20:42:20"   
 ````
+
 Functions using `Tags` are:
+
 - `addTagsRepo`,
 - `getTagsLocal`,
 - `getTagsGithub`,
@@ -361,6 +388,7 @@ Functions using `Tags` are:
 - `searchInGithubRepo`.
 
 <h5> Note </h5>
+
 In the following way one can specify his own `Tags` for artifacts by setting artifact's attribute before call of the `saveToRepo` function:
 `attr(x, "tags" ) = c( "name1", "name2" )`, where `x` is artifact and `name1, name2` are Tags specified by a user. It can be also done in a new, simpler way by using \code{userTags} parameter like this: 
 `saveToRepo(model, repoDir, userTags = c("my_model", "do not delete"))`.
